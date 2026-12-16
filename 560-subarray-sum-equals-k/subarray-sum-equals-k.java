@@ -1,3 +1,4 @@
+import java.util.*;
 class Solution {
     public int subarraySum(int[] nums, int k) {
 
@@ -14,5 +15,19 @@ class Solution {
             }
         }
         return totalSubarrays;
+
+       /* int sum = 0;
+        HashMap<Integer, Integer> map = new HashMap<>();
+        map.put(0, 1);
+
+        for(Integer freq: nums) {
+            sum += freq;
+            if(map.containsKey(sum - k)) {
+                totalSubarrays += map.get(sum - k);
+                map.put(sum, map.getOrDefault(sum, 0) + 1);
+            }
+        }
+        return totalSubarrays;
+        */
     }
 }
